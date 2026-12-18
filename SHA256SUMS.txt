@@ -1,0 +1,3 @@
+eb8db1e6d81225fedddfc75da9b14e8511c237bec1ad8099f007333f46d4c786  LifeDesk-AI-0.1.0.exe
+b75ceff09a5ea8a4560d559b1a51fa1262bd8f95c9ec27e1729f29300105c3c9  LifeDesk-AI-0.1.0.msi
+eb84cc936dfffb548cd27d24ff07c4afa7f941e5c785f4f7a5c042c396981a4f  LifeDesk-AI-0.1.0.apk
