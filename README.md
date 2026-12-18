@@ -1,17 +1,23 @@
 # LifeDesk AI
 
-LifeDesk is a local assistant for Windows and Android. [Download the latest preview](https://github.com/InakolluPrashanth/LifeDesk-AI-Releases/releases/latest) and review its limitations before installing. This repository distributes binaries, release metadata and verification information. It contains no personal data, accounts or conversation logs.
+[Open LifeDesk](https://inakolluprashanth.github.io/LifeDesk-AI-Releases/app/) · [Website and supported downloads](https://inakolluprashanth.github.io/LifeDesk-AI-Releases/#downloads)
+
+LifeDesk is a local assistant for Windows, Android and compatible browsers. [Download the latest preview](https://github.com/InakolluPrashanth/LifeDesk-AI-Releases/releases/latest) and review its limitations before installing. This repository hosts the production site and distributes binaries, release metadata and verification information. It contains no personal data, accounts or conversation logs.
+
+## Start in a browser
+
+Choose Install inside the web app, then Save model for a one-time 491 MB download. Keep this tab open until the interface and model are both ready for offline use. This requires a recent browser with WebAssembly SIMD and sufficient private storage. Clearing site data removes locally saved work. You can use this option on supported Macs, Linux PCs, phones and Windows devices. Native macOS, Linux, iOS and Windows ARM64 installers are unavailable.
 
 ## Choose an installer
 
-- **Windows x64** — Choose the EXE for a guided installation or the MSI for Windows Installer. Use one format. Both install the same application for your account. Windows 10 or 11, Edge WebView2 and .NET Framework 4.8 are required. The files do not have an Authenticode signature.
+- **Windows x64** — Choose the EXE for a guided installation or the MSI for Windows Installer. Use one format. Both install the same application for your account. Windows 10 or 11, Edge WebView2 and .NET Framework 4.8 are required. These packages lack a Windows publisher signature. If Windows shows Unknown publisher or Windows protected your PC, stop and use the web app. Leave SmartScreen enabled.
 - **Android 10+** — Download the APK directly. It needs a current Android System WebView supporting WebAssembly SIMD. Follow Android’s installation prompts. Allow notifications for local reminders. This is a preview without physical device validation.
 
 ## Verify and start
 
-Compare the installer’s SHA-256 with the matching line of SHA256SUMS.txt in Releases. On Windows use `Get-FileHash .\LifeDesk-AI-0.1.0.exe -Algorithm SHA256` for the EXE. The application and website also verify the signed manifest against a pinned P-256 key. The public key is provided in public.json. Never install a file that fails verification.
+Compare the installer’s SHA-256 with the matching line of SHA256SUMS.txt in Releases. The website can verify the saved file locally in the Downloads section. The application and website also verify the signed manifest against a pinned P-256 key. The public key is provided in public.json. Never install a file that fails verification.
 
-Open Models and choose a model that fits your device. A one-time download from the model publisher or a verified local GGUF file is required. No account is needed for Qwen or SmolLM. Gemma import requires accepting its publisher terms separately. Each model has its own license. After setup, chat works offline. Model replies can be wrong. Review original sources for important information.
+Windows and Android installers starting with v0.2 include Qwen 2.5 0.5B for basic use. For earlier versions or a larger model, use Models to download from the publisher or import a matching GGUF. No account is needed for Qwen or SmolLM. Gemma import requires accepting its publisher terms separately. Each model has its own license. After setup, chat works offline. Model replies can be wrong. Review original sources for important information.
 
 News refreshes, update checks and model downloads use the network. Prompts and document processing stay local. Windows reminders run while the application is open or in the tray. Android may delay notifications for battery management.
 
