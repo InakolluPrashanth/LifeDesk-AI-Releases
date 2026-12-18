@@ -8,6 +8,10 @@ LifeDesk is a local assistant for Windows, Android and compatible browsers. [Dow
 
 Choose Install inside the web app, then Save model for a one-time 491 MB download. Keep this tab open until the interface and model are both ready for offline use. This requires a recent browser with WebAssembly SIMD and sufficient private storage. Clearing site data removes locally saved work. You can use this option on supported Macs, Linux PCs, phones and Windows devices. Native macOS, Linux, iOS and Windows ARM64 installers are unavailable.
 
+## Version 0.3.0
+
+LifeDesk remembers your default model and shows how long replies take. Choose **Make default** on an installed model in Models. Use **Review speech before sending** in Voice to correct dictation. Qwen 3 4B is available as an optional download on compatible Windows PCs. Android and web use smaller models.
+
 ## Choose an installer
 
 - **Windows x64** — Choose the EXE for a guided installation or the MSI for Windows Installer. Use one format. Both install the same application for your account. Windows 10 or 11, Edge WebView2 and .NET Framework 4.8 are required. These packages lack a Windows publisher signature. If Windows shows Unknown publisher or Windows protected your PC, stop and use the web app. Leave SmartScreen enabled.
