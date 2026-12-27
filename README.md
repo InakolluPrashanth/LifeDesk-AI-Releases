@@ -8,9 +8,9 @@ LifeDesk is a local assistant for Windows, Android and compatible browsers. [Dow
 
 Choose Install inside the web app, then Save model for a one-time 491 MB download. Keep this tab open until the interface and model are both ready for offline use. This requires a recent browser with WebAssembly SIMD and sufficient private storage. Clearing site data removes locally saved work. You can use this option on supported Macs, Linux PCs, phones and Windows devices. Native macOS, Linux, iOS and Windows ARM64 installers are unavailable.
 
-## Version 0.3.0
+## Version 3.0.4
 
-LifeDesk remembers your default model and shows how long replies take. Choose **Make default** on an installed model in Models. Use **Review speech before sending** in Voice to correct dictation. Qwen 3 4B is available as an optional download on compatible Windows PCs. Android and web use smaller models.
+LifeDesk AI 3.0.4 brings Mihira voice conversations, smoother speech playback, local dictation, multi-file chat, project and chat controls, and an Online or Offline indicator. AI runs on your device. The Windows and Android installers include Qwen 2.5 0.5B. Qwen 3 4B is an optional download for compatible Windows PCs. Windows x64 requires WebView2 and .NET Framework 4.8. Windows packages have no Authenticode publisher signature. If Windows warns you, stop and use the web app. Keep security protections enabled. Android 10+ is a preview without physical device validation. Telugu voice support is experimental.
 
 ## Choose an installer
 
