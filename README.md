@@ -6,15 +6,15 @@ LifeDesk is a local assistant for Windows, Android and compatible browsers. [Dow
 
 ## Start in a browser
 
-Choose Install inside the web app, then Save model for a one-time 491 MB download. Keep this tab open until the interface and model are both ready for offline use. This requires a recent browser with WebAssembly SIMD and sufficient private storage. Clearing site data removes locally saved work. You can use this option on supported Macs, Linux PCs, phones and Windows devices. Native macOS, Linux, iOS and Windows ARM64 installers are unavailable.
+On first open the web app automatically downloads Qwen 2.5 0.5B (491 MB) on compatible devices. You can cancel and retry from Install. Delete saved models in Models before removing the web app to free storage without deleting chats. Keep this tab open until the interface and model are both ready for offline use. This requires a recent browser with WebAssembly SIMD and sufficient private storage. Clearing site data removes locally saved work. You can use this option on supported Macs, Linux PCs, phones and Windows devices. Native macOS, Linux, iOS and Windows ARM64 installers are unavailable.
 
-## Version 3.0.6
+## Version 3.0.7
 
-LifeDesk AI 3.0.6 answers questions about the founder and inventor in chat and voice without waiting for the language model. The offline speech dictionary includes the founder’s name. Windows adds a two-question microphone check and rollback support during upgrades. AI runs on your device. The Windows and Android installers include Qwen 2.5 0.5B. Qwen 3 4B is an optional download for compatible Windows PCs. Windows x64 requires WebView2 and .NET Framework 4.8. Windows packages have no Authenticode publisher signature. If Windows warns you, stop and use the web app. Keep security protections enabled. Android 10+ is a preview without physical device validation. Telugu voice support is experimental.
+LifeDesk AI 3.0.7 adds a new icon, earlier model loading and faster spoken replies. Windows and Android include Qwen 2.5 0.5B for offline chat. On Windows, a full uninstall removes LifeDesk-managed model files. Upgrades keep them. Back up models before uninstalling if needed. Windows x64 requires WebView2, .NET Framework 4.8 and the Visual C++ v14 x64 runtime. Windows packages have no Authenticode publisher signature. If Windows warns you, keep protections enabled and use the web app. Android 10+ is a preview without physical device validation. Telugu voice support is experimental.
 
 ## Choose an installer
 
-- **Windows x64** — Choose the EXE for a guided installation or the MSI for Windows Installer. Use one format. Both install the same application for your account. Windows 10 or 11, Edge WebView2 and .NET Framework 4.8 are required. These packages lack a Windows publisher signature. If Windows shows Unknown publisher or Windows protected your PC, stop and use the web app. Leave SmartScreen enabled.
+- **Windows x64** — Choose the EXE for a guided installation or the MSI for Windows Installer. Use one format. Both install the same application for your account. Windows 10 or 11, Edge WebView2, .NET Framework 4.8 and the Visual C++ v14 x64 runtime are required. These packages lack a Windows publisher signature. If Windows shows Unknown publisher or Windows protected your PC, stop and use the web app. Leave SmartScreen enabled.
 - **Android 10+** — Download the APK directly. It needs a current Android System WebView supporting WebAssembly SIMD. Follow Android’s installation prompts. Allow notifications for local reminders. This is a preview without physical device validation.
 
 ## Verify and start
