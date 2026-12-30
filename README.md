@@ -4,13 +4,26 @@
 
 LifeDesk is a local assistant for Windows, Android and compatible browsers. [Download the latest preview](https://github.com/InakolluPrashanth/LifeDesk-AI-Releases/releases/latest) and review its limitations before installing. This repository hosts the production site and distributes binaries, release metadata and verification information. It contains no personal data, accounts or conversation logs.
 
+## Get LifeDesk AI 3.0.9 for free
+
+Chat offline and turn a response into a document. Select **Save PDF** under a reply, or open **Artifacts** to edit a draft before saving.
+
+| Device | Edition | Size | Free download |
+| --- | --- | --- | --- |
+| Windows x64 | Guided setup | 835.8 MB | [Download EXE](https://github.com/InakolluPrashanth/LifeDesk-AI-Releases/releases/download/v3.0.9/LifeDesk-AI-3.0.9.exe) |
+| Windows x64 | Windows Installer | 835.8 MB | [Download MSI](https://github.com/InakolluPrashanth/LifeDesk-AI-Releases/releases/download/v3.0.9/LifeDesk-AI-3.0.9.msi) |
+| Android 10+ | Preview | 776.1 MB | [Download APK](https://github.com/InakolluPrashanth/LifeDesk-AI-Releases/releases/download/v3.0.9/LifeDesk-AI-3.0.9.apk) |
+| Compatible browsers | Web app | 491 MB starter model | [Open LifeDesk](https://inakolluprashanth.github.io/LifeDesk-AI-Releases/app/) |
+
+Choose one Windows format. Windows installers have no publisher signature. Keep system protections enabled and use the web app if Windows warns you. [Check your download and system requirements](https://inakolluprashanth.github.io/LifeDesk-AI-Releases/#downloads).
+
 ## Start in a browser
 
 On first open the web app automatically downloads Qwen 2.5 0.5B (491 MB) on compatible devices. You can cancel and retry from Install. Delete saved models in Models before removing the web app to free storage without deleting chats. Keep this tab open until the interface and model are both ready for offline use. This requires a recent browser with WebAssembly SIMD and sufficient private storage. Clearing site data removes locally saved work. You can use this option on supported Macs, Linux PCs, phones and Windows devices. Native macOS, Linux, iOS and Windows ARM64 installers are unavailable.
 
-## Version 3.0.8
+## Version 3.0.9
 
-LifeDesk AI 3.0.8 brings the Pages logo to Windows and Android, including the app, launcher and Windows setup. Windows and Android include Qwen 2.5 0.5B for offline chat. On Windows, a full uninstall removes LifeDesk-managed model files. Upgrades keep them. Back up models before uninstalling if needed. Windows x64 requires WebView2, .NET Framework 4.8 and the Visual C++ v14 x64 runtime. Windows packages have no Authenticode publisher signature. If Windows warns you, keep protections enabled and use the web app. Android 10+ is a preview without physical device validation. Telugu voice support is experimental.
+LifeDesk AI 3.0.9 adds Save PDF under chat replies. Ask for a Word document or Excel spreadsheet to get a matching save button. Artifacts can export PDF, DOCX, XLSX, TXT, Markdown, HTML, JSON and CSV. Native exports are limited to 5 MB per file. Windows and Android include Qwen 2.5 0.5B for offline chat. On Windows, a full uninstall removes LifeDesk-managed model files. Upgrades keep them. Back up models before uninstalling if needed. Windows x64 requires WebView2, .NET Framework 4.8 and the Visual C++ v14 x64 runtime. Windows packages have no Authenticode publisher signature. If Windows warns you, keep protections enabled and use the web app. Android 10+ is a preview without physical device validation. Telugu voice support is experimental.
 
 ## Choose an installer
 
