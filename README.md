@@ -1,6 +1,6 @@
 # LifeDesk AI
 
-[Open LifeDesk](https://inakolluprashanth.github.io/LifeDesk-AI-Releases/app/) · [Website and supported downloads](https://inakolluprashanth.github.io/LifeDesk-AI-Releases/#downloads)
+[About LifeDesk AI](https://inakolluprashanth.github.io/LifeDesk-AI-Releases/about/) · [Open LifeDesk](https://inakolluprashanth.github.io/LifeDesk-AI-Releases/app/) · [Website and supported downloads](https://inakolluprashanth.github.io/LifeDesk-AI-Releases/#downloads)
 
 LifeDesk is a local assistant for Windows, Android and compatible browsers. [Download the latest preview](https://github.com/InakolluPrashanth/LifeDesk-AI-Releases/releases/latest) and review its limitations before installing. This repository hosts the production site and distributes binaries, release metadata and verification information. It contains no personal data, accounts or conversation logs.
 
