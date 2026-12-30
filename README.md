@@ -8,9 +8,9 @@ LifeDesk is a local assistant for Windows, Android and compatible browsers. [Dow
 
 On first open the web app automatically downloads Qwen 2.5 0.5B (491 MB) on compatible devices. You can cancel and retry from Install. Delete saved models in Models before removing the web app to free storage without deleting chats. Keep this tab open until the interface and model are both ready for offline use. This requires a recent browser with WebAssembly SIMD and sufficient private storage. Clearing site data removes locally saved work. You can use this option on supported Macs, Linux PCs, phones and Windows devices. Native macOS, Linux, iOS and Windows ARM64 installers are unavailable.
 
-## Version 3.0.7
+## Version 3.0.8
 
-LifeDesk AI 3.0.7 adds a new icon, earlier model loading and faster spoken replies. Windows and Android include Qwen 2.5 0.5B for offline chat. On Windows, a full uninstall removes LifeDesk-managed model files. Upgrades keep them. Back up models before uninstalling if needed. Windows x64 requires WebView2, .NET Framework 4.8 and the Visual C++ v14 x64 runtime. Windows packages have no Authenticode publisher signature. If Windows warns you, keep protections enabled and use the web app. Android 10+ is a preview without physical device validation. Telugu voice support is experimental.
+LifeDesk AI 3.0.8 brings the Pages logo to Windows and Android, including the app, launcher and Windows setup. Windows and Android include Qwen 2.5 0.5B for offline chat. On Windows, a full uninstall removes LifeDesk-managed model files. Upgrades keep them. Back up models before uninstalling if needed. Windows x64 requires WebView2, .NET Framework 4.8 and the Visual C++ v14 x64 runtime. Windows packages have no Authenticode publisher signature. If Windows warns you, keep protections enabled and use the web app. Android 10+ is a preview without physical device validation. Telugu voice support is experimental.
 
 ## Choose an installer
 
